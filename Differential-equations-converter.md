@@ -1,1 +1,3 @@
-Describes differential equations converter inputs/outputs
+Takes in a differential equation and solves it using basicfunctions.
+
+Unfinished.
