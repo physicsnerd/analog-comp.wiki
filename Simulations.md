@@ -22,3 +22,14 @@ An old file that tests a very early version of integrate() upon a square and a s
 
 ## Ion simulations
 
+### Corrected trapezoidal method
+
+A version of the ion simulation which has an in-file integrate() function that uses the corrected trapezoidal method. This method is not in basicfunctions and is included out of interest.
+
+### Using scipy
+
+A version of the ion simulation which uses the scipy.cumtrapz() method, from a very early phase of the project. Due to speed and accuracy issues, this version was abandoned but is included out of interest.
+
+### Full ion simulation
+
+The full ion simulation uses analogpack to operate and works much like the other simulations. Here the signal is the electric field.
