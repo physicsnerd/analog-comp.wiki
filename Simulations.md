@@ -33,3 +33,7 @@ A version of the ion simulation which uses the scipy.cumtrapz() method, from a v
 ### Full ion simulation
 
 The full ion simulation uses analogpack to operate and works much like the other simulations. Here the signal is the electric field.
+
+###Full ion simulation with DAC
+
+Same code as the full ion simulation but adjusted like the lorentz attractor to run on a Raspbery Pi using the same libraries.
