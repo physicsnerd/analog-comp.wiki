@@ -1,11 +1,5 @@
 ## Welcome to the analog-comp wiki!
 
-![Antikythera mechanism](https://upload.wikimedia.org/wikipedia/commons/6/66/NAMA_Machine_d%27Anticyth%C3%A8re_1.jpg)![analog computing machine at the Lewis Flight Propulsion Laboratory](https://upload.wikimedia.org/wikipedia/commons/0/0e/Analog_Computing_Machine_GPN-2000-000354.jpg)
-
-(The Antikythera mechanism and an analog computing machine at the Lewis Flight Propulsion Laboratory, courtesy [wiki](https://upload.wikimedia.org/wikipedia/commons/0/0e/Analog_Computing_Machine_GPN-2000-000354.jpg)[pedia](https://en.wikipedia.org/wiki/Analog_computer#/media/File:NAMA_Machine_d%27Anticyth%C3%A8re_1.jpg). Both were early analog computers.)
-
-
-
 This project is divided into several parts: testing, simulations, ion simulations, the analogpack module, and a differential equations converter. Each of these have their own separate pages with descriptions.
 
 Analog-comp is a library written in Python 3 meant to help users simulate an analog computer and also to solve differential equations using cumulative numerical methods as described in the paper *Cumulative High-Order Newton-Cotes Algorithms* by Garrett and Heather Young (the latter of whom is the main programmer in this project). This paper is uploaded in the Documentation folder.
