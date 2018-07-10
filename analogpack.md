@@ -20,3 +20,17 @@ A full list of basicfunctions is as follows, with a description:
 * derivative() - Takes in an array of (a minimum of) two values and the change between time steps. More accurate derivative functions require knowledge of the function, meaning they cannot be used.
 * pwm\_map() - Should not be called by the user; instead, call analog\_output(). Takes in the value to be scaled, the minimum and maximum possible values, and the resolution of the pwm.
 * step\_vary() - Does not currently work with the simpson method for integrating. Takes in all arrays of integrated data (up to four) and the "tolerance" for change of these values. If there is enough change, it increases or reduces the step size. See the Overall Documentation for a full description.
+
+And because the developer is a little over-proud of the integrate function, a further explanation:
+
+The function uses two dictionaries. The first associates a type, called 'typ' because of Python's built-in function type(), with a dictionary (so okay, a double dictionary and a dictionary, so really three dicts, but whatever) of steps that match to functions. So e.g., for the Simpson 3/8ths method:
+
+`overall_dict = {'simp38':{1:trap, 2:simp13, 3:simp38}, ...}`
+
+Then, for the rest of the steps, there's a dictionary
+
+`other_dict = {'simp38':simp38cum, ...}`
+
+which gives the "default" values, i.e., what should be done after the other steps.
+
+So then an if statement is used to check if the current step is listed in the `overall_dict`, and if not, the appropriate function is grabbed from `other_dict`, meaning that many if/else statements are removed. < / brag>
