@@ -6,10 +6,6 @@ The testing folder contains a selection of files used to test basicfunctions and
 
 This file is a very simple file that doesn't use basicfunctions that tests if the digital to analog converter setup is working using the trapezoidal method.
 
-### Simpson 1/3 confirmation
-
-This file is another very simple file meant to compare errors, written before the advent of basicfunctions. It is a very old file and probably will be removed from the repository.
-
 ### Overall confirmation of integrate()
 
 This file is currently set to compare the trapezoidal method, the simpson 1/3rd method, and the time-vary method on the function x^4, but it can be adjusted to compare other methods or to run on different nonlinear functions. A graph of the output in this particular case is given:
