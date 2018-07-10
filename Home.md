@@ -8,7 +8,8 @@ Analog-comp is a library written in Python 3 meant to help users simulate an ana
 
 Clone the repository using `git clone https://github.com/physicsnerd/analog-comp`. Then, `cd` into the setup folder and run `python setup.py install` to get the analogpack module ready for use. Simulations and tests (including the unit tests for analogpack) may be run where they are, and the analogpack module may be imported into any file in the system.
 
-###Dependencies
+### Dependencies
+
 If you wish to run these files on a Raspberry Pi, where some are designed to be run, you will need pigpio and RPi.GPIO installed. In general, you will need matplotlib and tabulate installed. Use `pip install package` to install these, with the package name replacing "package". Be sure to retrieve the correct version - this is a Python 3 project.
 
 ## Overview
