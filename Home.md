@@ -36,6 +36,6 @@ The analogpack package consists of the basicfunctions module, which has a very p
 
 The main file in the project, this takes in a differential equation and solves it using the methods outlined by analogpack and the other simulation files. It has a command line interface, and is currently unfinished.
 
-### Documentation
+## Further resources
 
 Documentation for all of this may be found in this wiki, the documentation folder, and the docstrings in the basicfunctions module.
