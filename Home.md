@@ -4,6 +4,8 @@ This project is divided into several parts: testing, simulations, ion simulation
 
 Analog-comp is a library written in Python 3 meant to help users simulate an analog computer and also to solve differential equations using cumulative numerical methods as described in the paper *Cumulative High-Order Newton-Cotes Algorithms* by Garrett and Heather Young (the latter of whom is the main programmer in this project). This paper is uploaded in the Documentation folder.
 
+This is useful because while analog computers can be built fairly easily, it is hard to test many different versions quickly, as each must literally be built from scratch. If the analog computer can on the other hand be simulated with a digital interface, then it is much easier to prototype analog computers and test ideas.
+
 ## Installation
 
 Clone the repository using `git clone https://github.com/physicsnerd/analog-comp`. Then, `cd` into the setup folder and run `python setup.py install` to get the analogpack module ready for use. Simulations and tests (including the unit tests for analogpack) may be run where they are, and the analogpack module may be imported into any file in the system.
