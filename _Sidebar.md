@@ -1,1 +1,3 @@
-![](https://edgylabs.com/happy-math-awareness-month-quantum)
+Welcome to the analog-comp project wiki!
+
+![math equations](https://imgur.com/gallery/PUdnVQf)
