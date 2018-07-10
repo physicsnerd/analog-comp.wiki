@@ -10,7 +10,7 @@ Clone the repository using `git clone https://github.com/physicsnerd/analog-comp
 
 ### Dependencies
 
-If you wish to run these files on a Raspberry Pi, where some are designed to be run, you will need pigpio and RPi.GPIO installed. In general, you will need matplotlib and tabulate installed. Use `pip install package` to install these, with the package name replacing "package". Be sure to retrieve the correct version - this is a Python 3 project.
+If you wish to run these files on a Raspberry Pi, where some are designed to be run, you will need pigpio, [MCP4922](https://github.com/mrwunderbar666/Python-RPi-MCP4922) (along with a MCP4922 dac circuit), and RPi.GPIO installed. In general, you will need matplotlib and tabulate installed. Use `pip install package` to install these, with the package name replacing "package". Be sure to retrieve the correct version - this is a Python 3 project.
 
 ## Overview
 
