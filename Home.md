@@ -8,7 +8,7 @@ This is useful because while analog computers can be built fairly easily, it is 
 
 ## Installation
 
-Clone the repository using `git clone https://github.com/physicsnerd/analog-comp`. Then, `cd` into the setup folder and run `python setup.py install` to get the analogpack module ready for use. Simulations and tests (including the unit tests for analogpack) may be run where they are, and the analogpack module may be imported into any file in the system.
+Clone the repository using `git clone https://github.com/physicsnerd/analog-comp`. Then, `cd` into the setup folder and run `python setup.py install` to get the analogpack module ready for use (if after doing this and running a file importing analogpack it claims it cannot find analogpack, check that analogpack may be imported in the command line, and then do `import sys`, `sys.path` and set `sys.path` in your program equal to the output). Simulations and tests (including the unit tests for analogpack) may be run where they are, and the analogpack module may be imported into any file in the system.
 
 ### Dependencies
 
