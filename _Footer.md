@@ -1,1 +1,1 @@
-Programs written by Heather Young ("physicsnerd") and Garrett Young, July 2018.
+Programs written by Auden Young ("physicsnerd"), July 2018.
